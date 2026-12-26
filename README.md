@@ -121,6 +121,7 @@ They do not inspect your network.
   HTTP, requests, responses and status codes
 - [Part 18](https://shrek696.github.io/DuckExplains-18/): databases, tables,
   rows, columns, primary keys and foreign keys
+- [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity, assets, threats, vulnerabilities and risk
 
 ---
 
