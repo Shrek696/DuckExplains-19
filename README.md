@@ -128,6 +128,7 @@ They do not inspect your network.
 - [Part 24](https://shrek696.github.io/DuckExplains-24/): how encryption works
 - [Part 25](https://shrek696.github.io/DuckExplains-25/): firewalls, network traffic, ports, rules and traffic directions
 - [Part 26](https://shrek696.github.io/DuckExplains-26/): antivirus
+- [Part 27](https://shrek696.github.io/DuckExplains-27/): social engineering
 
 ---
 
